@@ -1,17 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>centic9/actions:renovate"],
   "packageRules": [
     {
       "matchPackageNames": ["org.geotools:*"],
       "groupName": "org.geotools"
-    },
-    {
-      "matchPackageNames": ["org.junit.*:*"],
-      "groupName": "org.junit"
-    },
-    {
-      "matchPackageNames": ["org.apache.commons:*", "commons-io:*"],
-      "groupName": "org.apache.commons and commons-io"
     }
   ]
 }
